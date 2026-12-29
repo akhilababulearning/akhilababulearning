@@ -7,6 +7,7 @@ Lead Analyst and Full Stack Developer with 8+ years of experience.
 - 👯 I’m looking to collaborate on .NET, Angular and AI agent projects
 - 🤔 I’m looking for help with building real-world AI agents
 - 💬 Ask me about C#, .NET Core, Angular, Node.js, TypeScript, SQL, Azure and AWS
+- 🌐 Portfolio: [akhila-babu.vercel.app](https://akhila-babu.vercel.app/)
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/akhila-babu-3023761b3/) | akhilababu880@gmail.com
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: I was the Kerala University 4th rank holder for my entire BTech
